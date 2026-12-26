@@ -1,0 +1,26 @@
+---
+import { engineeringProjects } from '../data/products';
+---
+<section class="section engineering-section" id="engineering">
+  <div class="container">
+    <div class="section-heading">
+      <div><p class="eyebrow">Engineering & research</p><h2>Beyond the product<br /><em>laboratory.</em></h2></div>
+      <p>Experiments, tools and systems built across embedded hardware, software infrastructure and applied research. Each project links to its source repository.</p>
+    </div>
+    <div class="engineering-grid">
+      {engineeringProjects.map((project, index) => (
+        <article class:list={['engineering-card', { 'engineering-card-featured': project.featured }]}>
+          <div class="engineering-card-top">
+            <span class="engineering-index">0{index + 1} / 0{engineeringProjects.length}</span>
+            <span class="engineering-status"><i></i>{project.status}</span>
+          </div>
+          <p class="eyebrow">{project.category}</p>
+          <h3>{project.name}</h3>
+          <p class="engineering-description">{project.description}</p>
+          <div class="engineering-tags">{project.stack.map((item) => <span>{item}</span>)}</div>
+          <a class="text-link" href={project.repositoryUrl} target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
