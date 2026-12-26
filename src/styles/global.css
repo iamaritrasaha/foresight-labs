@@ -182,3 +182,22 @@ body>.intelligence-field.is-global .field-aura{
   .art-core.has-brand-image{width:116px;height:116px;border-radius:30px}
   .device-signal.has-brand-image{border-radius:30px}
 }
+
+
+/* Engineering and research portfolio */
+.engineering-section{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--bg-2) 42%,transparent))}
+.engineering-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.engineering-card{position:relative;display:flex;flex-direction:column;min-height:330px;padding:25px;border:1px solid var(--line);border-radius:23px;background:var(--surface);backdrop-filter:blur(16px);box-shadow:0 16px 44px rgba(35,49,71,.07);overflow:hidden;transition:transform .22s,border-color .22s,box-shadow .22s}
+.engineering-card:before{content:'';position:absolute;inset:0 auto 0 0;width:2px;background:linear-gradient(180deg,var(--accent),transparent);opacity:.65}
+.engineering-card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line));box-shadow:0 22px 54px rgba(35,49,71,.12)}
+.engineering-card-featured{background:linear-gradient(145deg,color-mix(in srgb,var(--surface-strong) 80%,transparent),color-mix(in srgb,var(--cyan) 5%,var(--surface)))}
+.engineering-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:30px}
+.engineering-index{font:10px 'DM Mono',monospace;letter-spacing:.1em;color:var(--muted)}
+.engineering-status{display:inline-flex;align-items:center;gap:7px;padding:6px 9px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font:10px 'DM Mono',monospace}
+.engineering-status i{width:6px;height:6px;border-radius:50%;background:var(--teal);box-shadow:0 0 9px color-mix(in srgb,var(--teal) 70%,transparent)}
+.engineering-card h3{font-size:clamp(1.55rem,3vw,2rem);margin:8px 0 12px}
+.engineering-description{font-size:13px;line-height:1.75;color:var(--muted);max-width:58ch;margin-bottom:22px}
+.engineering-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;margin-bottom:22px}
+.engineering-tags span{padding:5px 8px;border:1px solid var(--line);border-radius:7px;background:color-mix(in srgb,var(--surface-strong) 55%,transparent);font:10px 'DM Mono',monospace;color:var(--muted)}
+.engineering-card .text-link{align-self:flex-start}
+@media(max-width:760px){.engineering-grid{grid-template-columns:1fr}.engineering-card{min-height:0;padding:21px}.engineering-card-top{margin-bottom:22px}}
