@@ -81,4 +81,67 @@ export const products: Product[] = [
   },
 ];
 
+
+export type EngineeringProject = {
+  name: string;
+  slug: string;
+  category: string;
+  description: string;
+  status: string;
+  stack: string[];
+  repositoryUrl: string;
+  featured?: boolean;
+};
+
+export const engineeringProjects: EngineeringProject[] = [
+  {
+    name: 'Ryvo',
+    slug: 'ryvo',
+    category: 'Embedded systems · Home automation',
+    description: 'A local-first room automation and environmental monitoring system built around ESP32 and ESPHome. It combines an authenticated interface served directly by the device, sensor and relay control, routines, timers, and June, its browser-based assistant.',
+    status: 'In development',
+    stack: ['ESP32', 'ESPHome', 'ESP-IDF', 'Embedded C++', 'JavaScript'],
+    repositoryUrl: 'https://github.com/iamaritrasaha/ryvo',
+    featured: true,
+  },
+  {
+    name: 'TwinSignal',
+    slug: 'twinsignal',
+    category: 'Embedded systems · Automotive lighting',
+    description: 'Standalone ESP32-C3 firmware and a Wokwi simulation for dual-strip motorcycle lighting. It reads the original brake and indicator signals, then independently drives two WS2812B strips for sequential amber indicators and brake lighting.',
+    status: 'In development',
+    stack: ['ESP32-C3', 'Embedded C++', 'WS2812B', 'Wokwi'],
+    repositoryUrl: 'https://github.com/iamaritrasaha/TwinSignal',
+    featured: true,
+  },
+  {
+    name: 'PulseShift OTA',
+    slug: 'pulseshift-ota',
+    category: 'Embedded systems · Firmware delivery',
+    description: 'The signed firmware distribution channel for PulseShift, an ESP32 smart shift-light controller. The Android companion app verifies release metadata and signatures before transferring firmware over Bluetooth LE; the controller verifies the package and supports rollback.',
+    status: 'Released',
+    stack: ['ESP32', 'Bluetooth LE', 'Firmware OTA', 'ECDSA P-256'],
+    repositoryUrl: 'https://github.com/iamaritrasaha/PulseShift-OTA',
+    featured: true,
+  },
+  {
+    name: 'SeeDL',
+    slug: 'seedl',
+    category: 'Developer tools · Machine learning',
+    description: 'A Python visualization and diagnostics library for tensors, neural networks, classical machine-learning estimators, training diagnostics, and quantum states. It produces self-contained visualizations for notebooks and offline use.',
+    status: 'Built · Published package',
+    stack: ['Python', 'PyTorch', 'scikit-learn', 'NumPy', 'Qiskit'],
+    repositoryUrl: 'https://github.com/iamaritrasaha/seedl',
+  },
+  {
+    name: 'Relay',
+    slug: 'relay',
+    category: 'Desktop software · Device continuity',
+    description: 'A Linux-first cross-device continuity application that brings device discovery, secure pairing, notifications, clipboard sync, messaging, and local file transfer into a unified desktop experience.',
+    status: 'In development',
+    stack: ['Flutter', 'Dart', 'Rust', 'Tokio', 'GNOME'],
+    repositoryUrl: 'https://github.com/iamaritrasaha/relay',
+  },
+];
+
 export const productBySlug = (slug: string) => products.find((product) => product.slug === slug);
